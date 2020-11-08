@@ -1,1 +1,1 @@
-[тыц](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe)
+[https://i.postimg.cc/x1kxvXn7/image.jpg](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe)
