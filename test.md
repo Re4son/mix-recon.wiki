@@ -1,1 +1,0 @@
-![](https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe)
